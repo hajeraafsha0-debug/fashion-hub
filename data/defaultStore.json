@@ -1,0 +1,360 @@
+{
+  "banners": {
+    "announcementText": "Complimentary Pan-India Delivery on Orders Above ₹2,999 · Direct Concierge Ordering via WhatsApp",
+    "heroEyebrow": "Autumn / Winter Atelier Collection",
+    "heroHeadline": "Discover Your Style, Define Your Elegance.",
+    "heroSubtitle": "Afsha Fashion's Hub brings together heirloom Indian silhouettes, refined western tailoring, and breathable everyday luxury in our signature palette of espresso brown, powder blue, and warm cream.",
+    "heroImage": "/src/assets/images/hero_fashion_banner_1796290951712.jpg",
+    "promoEyebrow": "Festive & Occasion Capsule",
+    "promoTitle": "Handcrafted Velvet & Chanderi Separates",
+    "promoSubtitle": "Tailored in small batches for effortless grace from intimate gatherings to grand celebrations.",
+    "promoImage": "/src/assets/images/party_evening_lehenga_1796290954489.jpg"
+  },
+  "products": [
+    {
+      "id": "afh-001",
+      "slug": "noor-chanderi-anarkali-set",
+      "name": "Noor Chanderi Embroidered Anarkali Set",
+      "category": "Ethnic Wear",
+      "subcategories": ["Women's Wear", "Ethnic Wear", "Party Wear"],
+      "price": 7800,
+      "discountPrice": 6490,
+      "description": "Crafted in handwoven ivory Chanderi silk with delicate powder-blue resham floral motifs and a sheer organza dupatta finished with scalloped zari edging.",
+      "fabricAndCare": "100% Pure Chanderi Silk with cotton mulmul lining. Dry clean only. Steam on low heat.",
+      "deliveryInfo": "Dispatched within 48 hours. Complimentary pan-India delivery on orders above ₹2,999.",
+      "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "Cream & Powder Blue", "hex": "#DCEAF3" },
+        { "name": "Espresso & Ivory", "hex": "#5A3828" }
+      ],
+      "images": [
+        "/src/assets/images/womens_ethnic_anarkali_1796290952894.jpg",
+        "atelier://ethnic-detail-embroidery",
+        "atelier://fabric-swatch-chanderi"
+      ],
+      "inStock": true,
+      "stockCount": 14,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isTrending": true,
+      "createdAt": "2026-11-28T10:00:00.000Z"
+    },
+    {
+      "id": "afh-002",
+      "slug": "sienna-linen-silk-wrap-dress",
+      "name": "Sienna Linen-Silk Pleated Wrap Dress",
+      "category": "Western Wear",
+      "subcategories": ["Women's Wear", "Western Wear", "Casual Wear"],
+      "price": 5200,
+      "discountPrice": 4490,
+      "description": "An architectural midi wrap silhouette in rich chocolate-brown linen-silk blend featuring finely knife-pleated raglan sleeves and a flattering waist tie.",
+      "fabricAndCare": "65% European Flax Linen, 35% Mulberry Silk. Gentle cold hand wash or dry clean.",
+      "deliveryInfo": "Ships within 24–48 hours with signature garment dust bag.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Chocolate Brown", "hex": "#5A3828" },
+        { "name": "Soft Powder Blue", "hex": "#B7D5E8" },
+        { "name": "Cream White", "hex": "#FAF8F4" }
+      ],
+      "images": [
+        "/src/assets/images/womens_western_dress_1796290952927.jpg",
+        "atelier://western-tailoring-sketch",
+        "atelier://fabric-swatch-linen"
+      ],
+      "inStock": true,
+      "stockCount": 18,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": true,
+      "createdAt": "2026-11-25T10:00:00.000Z"
+    },
+    {
+      "id": "afh-003",
+      "slug": "zoya-organza-fusion-drape-set",
+      "name": "Zoya Silk-Organza Draped Fusion Ensemble",
+      "category": "Women's Wear",
+      "subcategories": ["Women's Wear", "Party Wear", "Western Wear"],
+      "price": 8900,
+      "discountPrice": null,
+      "description": "Our signature atelier silhouette pairing a sculpted chocolate satin cowl bodice with cascading dual-tone powder blue and espresso organza skirt panels.",
+      "fabricAndCare": "Pure Silk Organza & Crepe Satin. Professional dry clean only.",
+      "deliveryInfo": "Made in small batches. Ships within 2–3 business days across India.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Chocolate & Powder Blue", "hex": "#5A3828" },
+        { "name": "Mist Blue & Ivory", "hex": "#B7D5E8" }
+      ],
+      "images": [
+        "/src/assets/images/hero_fashion_banner_1796290951712.jpg",
+        "atelier://fusion-drape-detail",
+        "atelier://fabric-swatch-organza"
+      ],
+      "inStock": true,
+      "stockCount": 9,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isTrending": true,
+      "createdAt": "2026-12-01T10:00:00.000Z"
+    },
+    {
+      "id": "afh-004",
+      "slug": "royal-velvet-zari-lehenga",
+      "name": "Meher Velvet & Zari Couture Lehenga",
+      "category": "Party Wear",
+      "subcategories": ["Party Wear", "Women's Wear", "Ethnic Wear"],
+      "price": 16500,
+      "discountPrice": 14200,
+      "description": "Heirloom micro-velvet lehenga in deep dark chocolate hand-embroidered with antique champagne zari florals, paired with a powder-blue silk organza dupatta.",
+      "fabricAndCare": "Micro Silk Velvet with pure organza dupatta. Specialist dry clean only.",
+      "deliveryInfo": "Includes custom muslin storage cover. Ships insured within 3–4 business days.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Dark Brown & Powder Blue", "hex": "#342219" }
+      ],
+      "images": [
+        "/src/assets/images/party_evening_lehenga_1796290954489.jpg",
+        "atelier://zari-craft-detail",
+        "atelier://fabric-swatch-velvet"
+      ],
+      "inStock": true,
+      "stockCount": 6,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isTrending": true,
+      "createdAt": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "id": "afh-005",
+      "slug": "aarav-raw-silk-nehru-kurta-set",
+      "name": "Aarav Raw Silk Nehru Jacket & Kurta Set",
+      "category": "Men's Wear",
+      "subcategories": ["Men's Wear", "Ethnic Wear", "Party Wear"],
+      "price": 6900,
+      "discountPrice": 5890,
+      "description": "Tailored three-piece menswear ensemble featuring a textured chocolate raw-silk Nehru waistcoat, crisp powder-blue cotton-silk kurta, and cream tailored trousers.",
+      "fabricAndCare": "100% Tussar Raw Silk waistcoat; Cotton-Silk kurta & trousers. Dry clean recommended.",
+      "deliveryInfo": "Dispatched within 48 hours with complimentary garment hanger cover.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "Espresso & Powder Blue", "hex": "#5A3828" },
+        { "name": "Cream & Mist Blue", "hex": "#FAF8F4" }
+      ],
+      "images": [
+        "/src/assets/images/mens_tailored_kurta_1796290954003.jpg",
+        "atelier://mens-tailoring-cut",
+        "atelier://fabric-swatch-rawsilk"
+      ],
+      "inStock": true,
+      "stockCount": 15,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isTrending": true,
+      "createdAt": "2026-11-24T10:00:00.000Z"
+    },
+    {
+      "id": "afh-006",
+      "slug": "kashmir-silk-pashmina-stole",
+      "name": "Alizeh Cashmere-Silk Pashmina Stole",
+      "category": "Accessories",
+      "subcategories": ["Accessories", "Ethnic Wear", "Casual Wear"],
+      "price": 3200,
+      "discountPrice": 2690,
+      "description": "Featherlight hand-loomed cashmere and mulberry silk stole finished with delicate eyelash fringes, designed to complement both ethnic and western wardrobes.",
+      "fabricAndCare": "70% Fine Cashmere, 30% Mulberry Silk. Dry clean only.",
+      "deliveryInfo": "Presented in an Afsha signature keepsake box. Ships within 24 hours.",
+      "sizes": ["Free Size"],
+      "colors": [
+        { "name": "Powder Blue", "hex": "#B7D5E8" },
+        { "name": "Chocolate Brown", "hex": "#5A3828" },
+        { "name": "Cream White", "hex": "#FAF8F4" }
+      ],
+      "images": [
+        "/src/assets/images/accessories_silk_stole_1796290954274.jpg",
+        "atelier://accessory-weave-detail",
+        "atelier://fabric-swatch-cashmere"
+      ],
+      "inStock": true,
+      "stockCount": 26,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isTrending": false,
+      "createdAt": "2026-12-02T10:00:00.000Z"
+    },
+    {
+      "id": "afh-007",
+      "slug": "ivory-brass-clasp-atelier-clutch",
+      "name": "Amina Ivory Pebbled Leather Brass Clutch",
+      "category": "Accessories",
+      "subcategories": ["Accessories", "Party Wear", "Western Wear"],
+      "price": 4100,
+      "discountPrice": 3490,
+      "description": "Structured cream pebbled vegan-leather evening clutch featuring a bespoke brushed antique-brass lock and detachable crossbody chain.",
+      "fabricAndCare": "Cruelty-free pebbled leather exterior, suede-touch espresso lining. Wipe with soft dry cloth.",
+      "deliveryInfo": "Ships within 24–48 hours with protective cotton flannel pouch.",
+      "sizes": ["Free Size"],
+      "colors": [
+        { "name": "Cream White", "hex": "#FAF8F4" },
+        { "name": "Dark Brown", "hex": "#342219" }
+      ],
+      "images": [
+        "/src/assets/images/accessories_silk_stole_1796290954274.jpg",
+        "atelier://clutch-hardware-detail",
+        "atelier://fabric-swatch-leather"
+      ],
+      "inStock": true,
+      "stockCount": 12,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": true,
+      "createdAt": "2026-11-29T10:00:00.000Z"
+    },
+    {
+      "id": "afh-008",
+      "slug": "mist-blue-cotton-linen-coord-set",
+      "name": "Ira Powder Blue Linen Relaxed Co-ord Set",
+      "category": "Casual Wear",
+      "subcategories": ["Casual Wear", "Women's Wear", "Western Wear"],
+      "price": 3800,
+      "discountPrice": 3190,
+      "description": "Breathable stone-washed European linen shirt and wide-leg drawstring trousers in serene powder blue with mother-of-pearl buttons.",
+      "fabricAndCare": "100% Breathable Stone-Washed Linen. Machine wash gentle cold.",
+      "deliveryInfo": "Ready to ship within 24 hours.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Powder Blue", "hex": "#B7D5E8" },
+        { "name": "Cream White", "hex": "#FAF8F4" },
+        { "name": "Chocolate Brown", "hex": "#5A3828" }
+      ],
+      "images": [
+        "atelier://casual-linen-coord",
+        "/src/assets/images/womens_western_dress_1796290952927.jpg",
+        "atelier://fabric-swatch-linen"
+      ],
+      "inStock": true,
+      "stockCount": 22,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": true,
+      "createdAt": "2026-11-27T10:00:00.000Z"
+    },
+    {
+      "id": "afh-009",
+      "slug": "kabir-cotton-mandarin-casual-shirt",
+      "name": "Kabir Mandarin-Collar Cotton Slub Shirt",
+      "category": "Men's Wear",
+      "subcategories": ["Men's Wear", "Casual Wear", "Western Wear"],
+      "price": 2650,
+      "discountPrice": null,
+      "description": "Tailored everyday shirt cut from hand-spun cotton slub in soft powder blue with tonal topstitching and wooden buttons.",
+      "fabricAndCare": "100% Organic Cotton Slub. Cold wash, line dry in shade.",
+      "deliveryInfo": "Ships within 24–48 hours.",
+      "sizes": ["S", "M", "L", "XL", "XXL"],
+      "colors": [
+        { "name": "Soft Powder Blue", "hex": "#DCEAF3" },
+        { "name": "Cream White", "hex": "#FAF8F4" },
+        { "name": "Chocolate Brown", "hex": "#5A3828" }
+      ],
+      "images": [
+        "atelier://mens-mandarin-shirt",
+        "/src/assets/images/mens_tailored_kurta_1796290954003.jpg",
+        "atelier://fabric-swatch-cotton"
+      ],
+      "inStock": true,
+      "stockCount": 30,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isTrending": false,
+      "createdAt": "2026-11-20T10:00:00.000Z"
+    },
+    {
+      "id": "afh-010",
+      "slug": "aanya-kids-chanderi-festive-frock",
+      "name": "Aanya Kids' Chanderi & Organza Festive Dress",
+      "category": "Kids' Wear",
+      "subcategories": ["Kids' Wear", "Ethnic Wear", "Party Wear"],
+      "price": 2950,
+      "discountPrice": 2490,
+      "description": "Soft mulmul-lined Chanderi dress for little girls in soft powder blue and ivory with delicate ribbon ties and zero-itch seams.",
+      "fabricAndCare": "Pure Chanderi overlay with 100% soft organic cotton lining. Gentle hand wash.",
+      "deliveryInfo": "Ships within 48 hours.",
+      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-11Y"],
+      "colors": [
+        { "name": "Soft Powder Blue", "hex": "#B7D5E8" },
+        { "name": "Cream White", "hex": "#FAF8F4" }
+      ],
+      "images": [
+        "atelier://kids-festive-dress",
+        "/src/assets/images/womens_ethnic_anarkali_1796290952894.jpg",
+        "atelier://fabric-swatch-chanderi"
+      ],
+      "inStock": true,
+      "stockCount": 16,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isTrending": false,
+      "createdAt": "2026-11-26T10:00:00.000Z"
+    },
+    {
+      "id": "afh-011",
+      "slug": "ayaan-kids-cotton-silk-kurta-pajama",
+      "name": "Ayaan Junior Cotton-Silk Kurta & Waistcoat",
+      "category": "Kids' Wear",
+      "subcategories": ["Kids' Wear", "Ethnic Wear", "Casual Wear"],
+      "price": 2750,
+      "discountPrice": 2290,
+      "description": "Comfortable junior festive set in warm espresso brown and powder blue cotton-silk with elasticated cream trousers for all-day play.",
+      "fabricAndCare": "Breathable Cotton-Silk blend. Gentle cold wash or dry clean.",
+      "deliveryInfo": "Ships within 48 hours.",
+      "sizes": ["2-3Y", "4-5Y", "6-7Y", "8-9Y", "10-11Y"],
+      "colors": [
+        { "name": "Chocolate & Powder Blue", "hex": "#5A3828" },
+        { "name": "Cream & Mist Blue", "hex": "#DCEAF3" }
+      ],
+      "images": [
+        "atelier://kids-kurta-set",
+        "/src/assets/images/mens_tailored_kurta_1796290954003.jpg",
+        "atelier://fabric-swatch-cotton"
+      ],
+      "inStock": true,
+      "stockCount": 14,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isTrending": false,
+      "createdAt": "2026-11-22T10:00:00.000Z"
+    },
+    {
+      "id": "afh-012",
+      "slug": "celeste-tailored-cream-blazer-set",
+      "name": "Celeste Double-Breasted Cream Blazer Ensemble",
+      "category": "Western Wear",
+      "subcategories": ["Western Wear", "Women's Wear", "Party Wear"],
+      "price": 7400,
+      "discountPrice": 6290,
+      "description": "Impeccably structured cream wool-viscose blazer paired with chocolate-brown satin camisole detailing for boardroom poise and evening dinners.",
+      "fabricAndCare": "Fine Italian Viscose-Twill with satin lining. Dry clean only.",
+      "deliveryInfo": "Dispatched within 48 hours on tailored suit hanger.",
+      "sizes": ["XS", "S", "M", "L", "XL"],
+      "colors": [
+        { "name": "Cream White", "hex": "#FAF8F4" },
+        { "name": "Chocolate Brown", "hex": "#5A3828" }
+      ],
+      "images": [
+        "atelier://western-blazer-set",
+        "/src/assets/images/womens_western_dress_1796290952927.jpg",
+        "atelier://fabric-swatch-linen"
+      ],
+      "inStock": false,
+      "stockCount": 0,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isTrending": false,
+      "createdAt": "2026-11-15T10:00:00.000Z"
+    }
+  ],
+  "orders": [],
+  "messages": [],
+  "subscribers": [],
+  "adminAuth": {
+    "passwordHash": null
+  }
+}

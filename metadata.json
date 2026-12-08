@@ -1,0 +1,8 @@
+{
+  "name": "Afsha Fashion's Hub",
+  "description": "Discover Your Style, Define Your Elegance. A luxury clothing and fashion storefront by Afsha Fashion's Hub featuring curated ethnic, western, menswear, kids' wear, and accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
